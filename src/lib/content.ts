@@ -10,7 +10,8 @@ export const site = {
   description:
     "Portfolio of Lívia Kiss, a fullstack developer in the Netherlands, learning security and data. Open to work in the Netherlands, remote or Japan.",
   githubUrl: "https://github.com/liviakiss",
-  linkedinUrl: "https://www.linkedin.com/in/l%C3%ADvia-kiss-design/",
+  linkedinUrl: "https://www.linkedin.com/in/l%C3%ADviabuilds/",
+  youtubeUrl: "https://www.youtube.com/@liviaseccode",
   // The email address is NOT written out here on purpose. It is put together
   // in the browser only when someone clicks the button (see EmailButton.tsx),
   // so scrapers that read the page source do not find it.

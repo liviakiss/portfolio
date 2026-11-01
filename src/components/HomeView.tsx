@@ -128,6 +128,10 @@ export function HomeView({ commits }: { commits: Commit[] }) {
               <span className="mono">LinkedIn</span>
               <span>Lívia Kiss ↗</span>
             </a>
+            <a href={site.youtubeUrl} target="_blank" rel="noopener noreferrer">
+              <span className="mono">YouTube</span>
+              <span>@liviaseccode ↗</span>
+            </a>
           </aside>
         </div>
         <div className="foot-bottom">
